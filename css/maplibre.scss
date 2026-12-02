@@ -119,13 +119,18 @@
 		background-color: unset;
 		border: 0;
 	}
-
-	&--icon {
-		filter: var(--background-invert-if-dark);
-	}
 }
 
-.maplibregl-ctrl-group {
+// This file is injected globally on every page. The dark-mode inversion rules are scoped
+// to this app's map container so they cannot flip the Nextcloud-themed controls of other
+// map apps (e.g. the maps app) back to light colors in dark mode. The attribution summary
+// is left unscoped on purpose: it inverts MapLibre's own attribution button icon, which
+// other apps want too (the default icon is dark and would vanish on the dark pill).
+.osm-integration-map .maplibregl-ctrl-geocoder--icon {
+	filter: var(--background-invert-if-dark);
+}
+
+.osm-integration-map .maplibregl-ctrl-group {
 	filter: var(--background-invert-if-dark);
 }
 
