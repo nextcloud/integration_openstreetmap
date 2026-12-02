@@ -48,7 +48,6 @@ import { generateUrl } from '@nextcloud/router'
 import axios from '@nextcloud/axios'
 import { confirmPassword } from '@nextcloud/password-confirmation'
 import { showSuccess, showError } from '@nextcloud/dialogs'
-import '@nextcloud/dialogs/style.css'
 
 import { delay } from '../utils.js'
 
