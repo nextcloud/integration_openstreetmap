@@ -19,7 +19,7 @@ OC.L10N.register(
     "Search on the map" : "In der Karte suchen",
     "Warning, everything you type in the Unified Search menu will be sent to OpenStreetMap's Nominatim service." : "Achtung: Alles, was du im Menü einheitliche Suche eingibst, wird an den Nominatim-Dienst von OpenStreetMap gesendet.",
     "An administrator has disabled the OpenStreetMap Unified Search provider" : "Die Administration hat den Anbieter für die einheitliche Suche von OpenStreetMap deaktiviert",
-    "Enable OpenStreetMap link previews" : "OpenStreetMap-Linkvorschauen aktivieren",
+    "Enable OpenStreetMap link previews" : "OpenStreetMap-Link-Vorschauen aktivieren",
     "Prefer simple OpenStreetMap frame" : "Einen einfachen OpenStreetMap-Frame bevorzugen",
     "Enable navigation link" : "Navigations-Link aktivieren",
     "Routing profile" : "Profil für Routenberechnung",
