@@ -103,7 +103,7 @@ class ConfigControllerTest extends TestCase {
 
 		$this->assertCount(1, $this->auditEvents, 'Should audit the new setting');
 		self::assertSame(
-			['setting' => 'proxy_osm', 'oldValue' => null, 'newValue' => '1', 'user' => 'admin'],
+			['setting' => 'proxy_osm', 'oldValue' => '', 'newValue' => '1', 'user' => 'admin'],
 			$this->auditEvents[0]->getParameters(),
 		);
 	}
