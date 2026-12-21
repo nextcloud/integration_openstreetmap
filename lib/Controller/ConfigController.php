@@ -119,6 +119,7 @@ class ConfigController extends Controller {
 	 * The `$operation` parameter of `CriticalActionPerformedEvent` only exists since Nextcloud 36;
 	 * on Nextcloud 35 the extra constructor argument is silently ignored by PHP. The app's pinned
 	 * OCP stubs predate the extra parameter, hence the psalm suppression.
+	 * Null parameters are logged as empty strings.
 	 */
 	private function audit(
 		string $message,
@@ -126,6 +127,7 @@ class ConfigController extends Controller {
 		string $operation,
 		bool $obfuscateParameters = false,
 	): void {
+		$params = array_map(static fn ($value) => $value ?? '', $params);
 		/** @psalm-suppress TooManyArguments */
 		$this->eventDispatcher->dispatchTyped(new CriticalActionPerformedEvent(
 			$message,
