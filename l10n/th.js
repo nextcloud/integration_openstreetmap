@@ -6,7 +6,7 @@ OC.L10N.register(
     "Map directions (by OSRM)" : "เส้นทางบนแผนที่ (โดย OSRM)",
     "OpenStreetMap locations" : "ตำแหน่งจาก OpenStreetMap",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
     "OpenStreetMap integration" : "การผสานรวม OpenStreetMap",
     "Integration of OpenStreetMap" : "การผสานรวมกับ OpenStreetMap",

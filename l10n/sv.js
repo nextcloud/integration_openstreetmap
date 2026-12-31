@@ -18,7 +18,7 @@ OC.L10N.register(
     "Proxy map tiles/vectors requests via Nextcloud" : "Vidarebefordra begäranden om kartplattor och vektorer via Nextcloud",
     "Search on the map" : "Sök på kartan",
     "Warning, everything you type in the Unified Search menu will be sent to OpenStreetMap's Nominatim service." : "Varning: allt du skriver i menyn för enhetlig sökning skickas till Nominatim-tjänsten från OpenStreetMap.",
-    "An administrator has disabled the OpenStreetMap Unified Search provider" : "En administratör har inaktiverat OpenStreetMaps leverantör för enhetlig sökning",
+    "An administrator has disabled the OpenStreetMap Unified Search provider" : "En administratör har inaktiverat OpenStreetMaps sökleverantör för den gemensamma sökningen",
     "Enable OpenStreetMap link previews" : "Aktivera förhandsvisningar av OpenStreetMap-länkar",
     "Prefer simple OpenStreetMap frame" : "Föredra en enkel OpenStreetMap-karta",
     "Enable navigation link" : "Aktivera navigeringslänk",
