@@ -10,7 +10,7 @@ OC.L10N.register(
     "Connected accounts" : "Anslutna konton",
     "OpenStreetMap integration" : "OpenStreetMap-integrering",
     "Integration of OpenStreetMap" : "Integrering med OpenStreetMap",
-    "OpenStreetMap integration provides a search provider for locations, a reference\nprovider to render location links from various map services (OpenStreetMap, Google maps...) and a custom link picker\ncomponent to quickly insert a location link by searching or selecting a point on an (awesome) interactive map." : "OpenStreetMap-integreringen tillhandahåller en sökleverantör för platser, en referensleverantör som visar platslänkar från olika karttjänster (OpenStreetMap, Google Maps …) och en anpassad länkväljare. Med den kan du snabbt infoga en platslänk genom att söka eller välja en punkt på en interaktiv karta.",
+    "OpenStreetMap integration provides a search provider for locations, a reference\nprovider to render location links from various map services (OpenStreetMap, Google maps...) and a custom link picker\ncomponent to quickly insert a location link by searching or selecting a point on an (awesome) interactive map." : "OpenStreetMap-integreringen tillhandahåller en sökleverantör för platser, en referensleverantör\nsom återger platslänkar från olika karttjänster (OpenStreetMap, Google Maps …) och en anpassad länkväljare\nför att snabbt infoga en platslänk genom att söka eller välja en punkt på en (fantastisk) interaktiv karta.",
     "OpenStreetMap options saved" : "OpenStreetMap-inställningarna har sparats",
     "Failed to save OpenStreetMap options" : "Det gick inte att spara OpenStreetMap-inställningarna",
     "Maptiler API key" : "API-nyckel för MapTiler",
