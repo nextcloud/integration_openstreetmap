@@ -43,7 +43,7 @@
 				</div>
 				<div class="route--info">
 					<NcButton @click="editing = !editing">
-						{{ editing ? t('integration_openstreetmap', 'Cancel edition') : t('integration_openstreetmap', 'Edit route') }}
+						{{ editing ? t('integration_openstreetmap', 'Cancel editing') : t('integration_openstreetmap', 'Edit route') }}
 						<template #icon>
 							<CloseIcon v-if="editing" :size="20" />
 							<PencilOutlineIcon v-else :size="20" />
