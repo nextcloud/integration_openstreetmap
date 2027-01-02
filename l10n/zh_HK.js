@@ -31,7 +31,7 @@ OC.L10N.register(
     "Duration: {duration}" : "持續時間：{duration}",
     "Link type" : "連結類型",
     "Generate direction link" : "產生方向連結",
-    "Link could not be copied to clipboard" : "連結無法複製到剪貼板",
+    "Link could not be copied to clipboard" : "連結無法複製到剪貼簿",
     "Cancel edition" : "取消版本",
     "Edit route" : "編輯路線",
     "Copy direction link" : "複製方向連結",
